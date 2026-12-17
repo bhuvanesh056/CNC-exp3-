@@ -85,21 +85,30 @@ enable
 configure terminal
 
 vlan 10
-name STUDENTS
+name ECE
 exit
 
 vlan 20
-name STAFF
+name CSE
 exit
 
-interface range fastEthernet 0/1-2
+vlan 30
+name EEE
+exit
+
+interface range fastEthernet 0/1-4
 switchport mode access
 switchport access vlan 10
 exit
 
-interface range fastEthernet 0/3-4
+interface range fastEthernet 0/5-8
 switchport mode access
 switchport access vlan 20
+exit
+
+interface range fastEthernet 0/9-10
+switchport mode access
+switchport access vlan 30
 exit
 
 end
@@ -107,7 +116,7 @@ write memory
 ```
 ### OUTPUT
 
-<img width="1600" height="1452" alt="image" src="https://github.com/user-attachments/assets/cf005bc9-6628-40fc-bd3a-91bef4a38488" />
+<img width="1809" height="3070" alt="05d46836-96a7-4057-95b7-6cbfaf4412f5" src="https://github.com/user-attachments/assets/aa773667-f3e5-4b22-bd32-d404d550adce" />
 
 ### RESULT
 
